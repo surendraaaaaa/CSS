@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .sur{
+            display: inline-block;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            align-content: center;
+            margin-top: 40px;
+            color: aliceblue;
+            background-color: aqua;
+            border-radius: 100%;
+            animation: bounce 5s linear 2s infinite normal;
+            transition: border-radius 4s linear;
+
+        }
+        .div{
+            display: inline-block;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            align-content: center;
+            margin-top: 40px;
+            color: white;
+            background-color: palevioletred;
+            animation: change 5s linear 2s infinite normal;
+            transition: font-size 4s linear;
+        }
+        .div:hover{
+            font-size: 30px;
+            background-color: black;
+        }
+        .sur:hover{
+            font-style: italic;
+            background-color: black;
+        }
+        @keyframes bounce {
+            0%{
+                transform: translateY(0px) rotate(0deg);
+                
+            }
+            50%{
+                transform: translateY(500px) rotate(90deg);
+                background-color: blue;
+            }
+            75%{
+                transform: translateY(250px) rotate(180deg);
+                background-color: chartreuse;
+            }
+            100%{
+                transform: translateY(0px) rotate(360deg);
+            }
+        }
+        @keyframes change {
+            0%{
+                transform: translateX(0px);
+            }
+            25%{
+                transform: translateX(250px) rotate(45deg);
+                width: 200px;
+                background-color: blue;
+            }
+            50%{
+                transform: translateX(500px) rotate(90deg);
+                width: 100px;
+                border-radius: 50%;
+                background-color: chartreuse;
+
+            }
+            75%{
+                transform: translateX(250px) rotate(180deg);
+                border-radius: 100%;
+
+                background-color: gold;
+            }
+            100%{
+                transform: translateX(0px) rotate(360deg);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="sur">SURENDRA</div>
+    <div class="div">DIVYA</div>
+
+</body>
+</html>

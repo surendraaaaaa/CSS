@@ -1,0 +1,40 @@
+h1:hover {
+    color: aqua;
+}
+p:hover {
+    color: blue;
+}
+div{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    margin: 5px;
+    padding: 5px;
+}
+div:hover{
+    background-color: greenyellow;
+    height: 400px;
+    width: 400px;}
+input:focus{
+    outline: 1px solid red;
+    border: 1px solid red;
+    width: 100px;
+}
+a:link{
+    color: aqua;
+}
+a:visited{
+    color: bisque;
+}
+a:hover{
+    color: brown;
+}
+a:active{
+    color: blue;
+}
+h1::after{
+    content: "😘";
+        color: aqua;
+}
+
+      

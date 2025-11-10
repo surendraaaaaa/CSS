@@ -1,0 +1,22 @@
+h1:hover{
+    background-color: aqua;
+}
+input:focus{
+    outline: 1px solid aqua;
+    border: 1px solid aqua;
+}
+input::placeholder{
+    color: aquamarine;
+}
+input{
+    color: greenyellow;
+}
+a:link{
+    color: aqua;
+}
+a:visited{
+    color: cornflowerblue;
+}
+a:active{
+    color: black;
+}

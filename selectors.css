@@ -1,0 +1,43 @@
+
+div > p,h2,h3,h4{
+    color:brown
+}
+h2 + h3{
+    font-style: italic;
+}
+h1 ~ div{
+    background-color: mediumvioletred;
+}
+h1 + div{
+    background-color: darkgreen;
+}
+h4~p,h5{
+    background-color: chartreuse;
+}
+h4[class|="common"]{
+    background-color: black;
+}
+input:focus{
+    outline: 1px solid red;
+    border: 1px solid red;
+}
+input::placeholder{
+    color:blue
+}
+input{
+    color: aqua;
+}
+li::marker{
+    color: aqua;
+    font-size: larger;
+    content: "😁";
+}
+h6::marker{
+    background-color: forestgreen;
+}
+h1::selection{
+    color: aqua;
+    background-color: black;
+    text-shadow: cyan;
+}
+

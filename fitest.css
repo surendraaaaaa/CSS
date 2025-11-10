@@ -1,0 +1,30 @@
+h1::first-letter{
+    color: aqua;
+    background-color: black;
+    font-style: italic;
+}
+p::first-line{
+    color: blue;
+    background-color: black;
+    font-style: oblique;
+}
+h2::after{
+    content: "😘";
+}
+h2::before{
+    content: "i ❤️ u";
+    font-style: italic;
+    background-color: gold;
+}
+a:link{
+    color: black;
+}
+a:hover{
+    color: aliceblue;
+}
+a:visited{
+    color: blue;
+}
+a:active{
+    color: gold;
+}

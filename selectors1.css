@@ -1,0 +1,23 @@
+h1[class]{
+    background-color: brown;
+
+}
+div[class="common"]{
+    background-color: aqua;
+}
+h3[class~="come"]{
+            color: red;
+}
+h1[class|="laks"]{
+    background-color: darkviolet;
+}
+h1[class^="divya"]{
+    background-color: crimson;
+}
+h1[class$="mali"]{
+    background-color: darkgreen;
+}
+h1[class*="h"]{
+    background-color: darkblue;
+}
+    
